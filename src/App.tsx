@@ -13,6 +13,7 @@ function App() {
 
   const handleSubmit = () => {
     setHasSubmitted(true);
+    setCurrentPage('results');
   };
 
   const handleRateAgain = () => {
@@ -26,6 +27,7 @@ function App() {
 
   const handleBackToForm = () => {
     setCurrentPage('form');
+    setHasSubmitted(false);
   };
 
   return (
